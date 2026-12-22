@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+title: "Non-Visual Driver Behavior Monitoring Using Vehicle Kinematics (UAH-DriveSet)"
+message: "If you use this software or technical report in your research or projects, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Zameni"
+    given-names: "Mohammad"
+    affiliation: "Team Apex 33"
+  - family-names: "Lotfi"
+    given-names: "Amirhossein"
+    affiliation: "Team Apex 33"
+repository-code: "https://github.com/M-Zameni/non-visual-driver-monitoring"
+abstract: >-
+  A leakage-free machine learning framework for classifying Normal, Drowsy,
+  and Aggressive driving behaviors strictly from non-visual vehicle kinematics
+  (speed and 3-axis raw/Kalman-filtered acceleration) on UAH-DriveSet, using
+  causal rolling features, nested 6-fold Leave-One-Driver-Out (LODO)
+  validation, uncertainty abstention, permutation explainability, and causal
+  temporal post-processing.
+keywords:
+  - driver-monitoring-system
+  - uah-driveset
+  - time-series
+  - machine-learning
+  - random-forest
+  - leave-one-driver-out
+  - uncertainty-estimation
+  - explainable-ai
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-22"
+references:
+  - type: conference-paper
+    authors:
+      - family-names: "Romera"
+        given-names: "Eduardo"
+      - family-names: "Bergasa"
+        given-names: "Luis M."
+      - family-names: "Arroyo"
+        given-names: "Roberto"
+    title: "Need Data for Driver Behaviour Analysis? Presenting the Public UAH-DriveSet"
+    collection-title: "IEEE International Conference on Intelligent Transportation Systems (ITSC)"
+    year: 2016
